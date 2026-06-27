@@ -1,0 +1,16 @@
+﻿# Large binaries — never commit
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+*.pth
+*.onnx
+*.weights
+datasets/
+runs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
