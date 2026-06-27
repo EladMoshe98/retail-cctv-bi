@@ -2,10 +2,6 @@
 
 > A computer vision pipeline that transforms existing retail CCTV footage into actionable business intelligence — footfall counting, dwell-time analysis, floor heatmaps, and shelf-reach detection.
 
-**Computer Vision Group Project — Group 3**  
-MSc Computer Science · IE Madrid · 2025–2026  
-*Elad · Juan Manuel · Augusto · Enzo · Nicolas*
-
 ---
 
 ## Overview
